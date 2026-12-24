@@ -36,7 +36,10 @@
       "title": "Seat Lights",
       "description": "One switch: keeps the seat (headrest) logos lit, no timer, until you switch it off; off while the car is locked with the engine off (G87 M2: the body controller's lamp output 45). The switch is kept across drives. EXPERIMENTAL.",
       "uninstallable": true,
-      "mguHmi": ["ID8"]
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
     },
     {
       "id": "ida-dash-cluster",
