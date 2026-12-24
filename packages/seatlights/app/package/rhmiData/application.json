@@ -12,7 +12,8 @@
         "applicationFilePath": "./uiDescriptions/ID8/application.xml",
         "uiDescriptionFilePath": "./uiDescriptions/ID8/uiDescription.json",
         "hmi": [
-          "ID8"
+          "ID7",
+          "ID8
         ]
       }
     ],
@@ -23,7 +24,8 @@
         "stringsPath": "./variantGroups/Common/texts",
         "resourcesPath": "./variantGroups/Common/images",
         "hmi": [
-          "ID8"
+          "ID7",
+          "ID8
         ],
         "brands": [
           "BMW"
