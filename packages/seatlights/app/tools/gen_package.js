@@ -86,11 +86,11 @@ write('rhmiData/application.json', {
     application: {
         uuid: UUID.application, type: 'OnlineApp', name: ID, vendor: 'SeatLights', version: VERSION, defaultLanguage: 'en_GB',
         uiDescriptions: [{ applicationFilePath: './uiDescriptions/ID8/application.xml',
-            uiDescriptionFilePath: './uiDescriptions/ID8/uiDescription.json', hmi: ['ID8'] }],
+            uiDescriptionFilePath: './uiDescriptions/ID8/uiDescription.json', hmi: ['ID7', 'ID8'] }],
         stringBundleUuid: UUID.stringBundle,
         resourceBundleUuid: UUID.resourceBundle,
         variantGroups: [{ stringsPath: './variantGroups/Common/texts', resourcesPath: './variantGroups/Common/images',
-            hmi: ['ID8'], brands: ['BMW'] }],
+            hmi: ['ID7', 'ID8'], brands: ['BMW'] }],
         entryPoints: [{
             name: ID, uuid: UUID.entryPoint, textId: 'SID_SL_TITLE', icon: 'seatlights_icon.png',
             insertionStateId: 20974, insertionFocusId: 2, insertionMode: 'INSERT_BELOW', insertionOrder: 0,
@@ -119,7 +119,7 @@ write('package.json', {
     engines: { node: '>=8.7.0' },
     author: 'SeatLights',
     license: 'MIT',
-    mguHmi: ['ID8'],
+    mguHmi: ['ID7', 'ID8'],
     /* MGU Store starts it with the head unit (without a screen until opened): with the switch ON, the logos come on each drive */
     mguAppStartType: 'autostart',
 });
